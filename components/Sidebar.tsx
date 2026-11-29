@@ -2,16 +2,17 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Clapperboard, Compass, Heart, Home, MessageCircleMore, PlusSquare, Trophy, User, Users } from "lucide-react";
+import { Clapperboard, Compass, Heart, Home, MessageCircleMore, PlusSquare, Trophy, User, UserRoundSearch, Users } from "lucide-react";
 
 const items = [
   { href: "/", label: "Home", icon: Home },
   { href: "/explore", label: "Explore", icon: Compass },
   { href: "/hackathon", label: "Hackathon", icon: Trophy },
   { href: "/team-finder", label: "Team Finder", icon: Users },
-  { href: "/community", label: "Community", icon: Users },
   { href: "/clips", label: "Dev Clips", icon: Clapperboard },
   { href: "/following", label: "Following", icon: Heart },
+  { href: "/people", label: "People", icon: UserRoundSearch },
+  { href: "/community", label: "Community", icon: Users },
   { href: "/chat", label: "Messages", icon: MessageCircleMore },
   { href: "/live", label: "Create", icon: PlusSquare },
   { href: "/profile", label: "Profile", icon: User }
